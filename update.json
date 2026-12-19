@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.4/DailyTaskManager.apk",
-  "notes": "Settings ab categories me hain — category tap karo, usi ki settings next page par khulegi. Widget ka pehla wala clean look wapas aa gaya hai, ab blur ke saath."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.5/DailyTaskManager.apk",
+  "notes": "Widget me untick karne par cut line bhi hat jayegi. Widget ka shape iOS folder jaisa round + blur. Pura app liquid glass — tabs slide hote hain, popup blur background ke saath aata hai."
 }
