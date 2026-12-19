@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.3/DailyTaskManager.apk",
-  "notes": "Settings ab live change honge (colour/theme/bin sab), widget double-corner fix, text har jagah saaf dikhega, naya Background option (Gradient/Solid/Photo), floating glass pill tabs, iOS-style frosted long-press popup."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.4/DailyTaskManager.apk",
+  "notes": "Settings ab categories me hain — category tap karo, usi ki settings next page par khulegi. Widget ka pehla wala clean look wapas aa gaya hai, ab blur ke saath."
 }
