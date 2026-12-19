@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.5/DailyTaskManager.apk",
-  "notes": "Widget me untick karne par cut line bhi hat jayegi. Widget ka shape iOS folder jaisa round + blur. Pura app liquid glass — tabs slide hote hain, popup blur background ke saath aata hai."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.6/DailyTaskManager.apk",
+  "notes": "Cards ke beech wala rectangle gaya. List me tick/untick ab kaam karega. Widget Transparent light theme me sach me transparent. App khulte hi splash screen — icon + Made by Hrithik Kumar. Left/right swipe karke tabs switch karo."
 }
