@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.9/DailyTaskManager.apk",
-  "notes": "Widget blur slider: Settings > Widget me bhi Blur/Transparent + blur amount slider hai. Appearance aur Widget dono ka blur sync rahega; change karte hi widget refresh hoga aur app par bhi wahi blur lagega."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.10/DailyTaskManager.apk",
+  "notes": "App blur aur widget blur ab alag-alag (independent) hain — ek slider badalne se dusra nahi badlega. Appearance wala blur sirf app ke liye, Settings > Widget > Widget blur sirf widget ke liye."
 }
