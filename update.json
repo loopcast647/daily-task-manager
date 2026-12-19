@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.7/DailyTaskManager.apk",
-  "notes": "URGENT fix: v1.6 app open nahi ho raha tha (splash crash) — v1.7 me fix ho gaya. Agar app khul nahi raha to APK direct install kar lo, data/login safe rahega."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.8/DailyTaskManager.apk",
+  "notes": "Widget theme: Settings > Widget me Light / Dark / System choose karo. Splash screen hata diya - app seedha khulega. Reminder: time wala task uske time se 2 ghante pehle se, bina time wala us din subah 6 baje se notification dega."
 }
