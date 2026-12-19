@@ -2,5 +2,5 @@
   "versionCode": 3,
   "versionName": "1.2",
   "apkUrl": "https://github.com/loopcast647/daily-task-manager/releases/download/v1.2/DailyTaskManager.apk",
-  "notes": "Widget blur fixed, widget corners less rounded, Settings no longer jumps to List, Theme Light/Dark/System, app colour fix, solid readable dialogs, Today's Task header only on List tab (scrolls), in-app Check for updates."
+  "notes": "Widget blur fixed + corners less rounded, Settings no longer jumps to List, Theme Light/Dark/System, app colour fix, solid readable dialogs, Today's Task header only on List (scrolls), Week starts today, Month bottom clipping fixed, glassy bottom tab bar, in-app Check for updates."
 }
